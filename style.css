@@ -1,0 +1,60 @@
+nav {
+    background-color: #222;
+    padding: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+li {
+    position: relative;
+    margin-right: 20px;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+a:hover {
+    background-color: #f4a261;
+    color: #222;
+    border-radius: 5px;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    background-color: #222;
+    list-style: none;
+    left: 0;
+    padding: 0;
+    margin: 0;
+    width: 200px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.submenu li {
+    margin: 0;
+}
+
+.submenu a {
+    padding: 10px;
+    display: block;
+}
+
+.submenu .submenu {
+    top: 0;
+    left: 100%;
+}
+
+li:hover>.submenu {
+    display: block;
+}
