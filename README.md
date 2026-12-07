@@ -171,7 +171,7 @@ Si deseas contribuir al proyecto:
 **Nombre del desarrollador**
 
 - GitHub: [@usuario](https://github.com/usuario)
-- Correo: correo@ejemplo.com
+- Correo: ejemplo_correo@ejemplo.com
 
 ## 📄 Licencia
 
