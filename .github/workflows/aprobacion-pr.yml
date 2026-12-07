@@ -19,7 +19,7 @@ jobs:
     name: Aprobación Manual de PR
     needs: validaciones
     runs-on: ubuntu-latest
-    environment: aprobacion-pr
+    environment: aprobación-pr
     steps:
       - name: Acción tras aprobar
         run: echo "El PR fue aprobado"
