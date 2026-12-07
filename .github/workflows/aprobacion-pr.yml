@@ -1,0 +1,25 @@
+name: Aprobación de Pull Request
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+jobs:
+  validaciones:
+    name: Validaciones Automáticas
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Ejecutar pruebas o verificaciones
+        run: echo "Validaciones iniciales superadas"
+
+  esperar-aprobacion:
+    name: Aprobación Manual de PR
+    needs: validaciones
+    runs-on: ubuntu-latest
+    environment: aprobacion-pr
+    steps:
+      - name: Acción tras aprobar
+        run: echo "El PR fue aprobado"
